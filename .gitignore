@@ -1,0 +1,14 @@
+/target/
+/engine/
+/Converted/
+*.exe
+*.dll
+*.zip
+*.pdb
+*.log
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
